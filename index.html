@@ -887,8 +887,7 @@ mt.addEventListener('click',()=>{const o=mn.classList.toggle('open');mt.setAttri
 mn.querySelectorAll('a').forEach(a=>a.addEventListener('click',close));
 document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
 /* reveal + count: 양방향 반복 (화면에서 완전히 벗어나면 되돌리고, 다시 들어오면 재생) */
-const countUp=el=>{const to=+el.dataset.to;if(R||to<10){el.textContent=to;return}const from=Math.max(0,to-30);const t0=performance.now(),D=1300;
- const step=t=>{const k=Math.min(1,(t-t0)/D),e=1-Math.pow(1-k,3);el.textContent=Math.round(from+(to-from)*e);if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const countUp=el=>{el.textContent=el.dataset.to};/* 숫자 굴리기 효과 제거: 검색엔진이 중간 숫자(예: 1997)를 읽어 AI 답변에 설립연도 오류가 생김 */
 const io=new IntersectionObserver(es=>{es.forEach(e=>{const el=e.target;
  if(e.intersectionRatio>=.15){if(!el.classList.contains('in')){el.classList.remove('up');el.classList.add('in');el.querySelectorAll('.count').forEach(countUp)}}
  else if(!e.isIntersecting){el.classList.remove('in');el.classList.toggle('up',e.boundingClientRect.top<0)}
