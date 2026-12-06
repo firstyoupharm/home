@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0e2238">
 <title>퍼스트유팜 | 의약품 CSO · 의원 온라인 브랜딩</title>
-<meta name="description" content="의약품 CSO를 중심으로 병원 홈페이지·네이버 블로그·검색정보 관리, 원내 안내자료와 온라인 개원 준비를 지원합니다. 2004년부터 이어온 의료 현장 경험, 퍼스트유팜.">
+<meta name="description" content="퍼스트유팜은 약사법에 따라 신고한 대구의 의약품 판촉영업자(CSO)입니다. 제약사 위탁으로 의료진께 전문의약품 정보를 전하고, 병원 온라인 브랜딩도 지원합니다.">
 <link rel="canonical" href="https://firstyoupharm.com/">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
@@ -13,7 +13,7 @@
 <meta property="og:locale" content="ko_KR">
 <meta property="og:url" content="https://firstyoupharm.com/">
 <meta property="og:title" content="퍼스트유팜 | 의약품 CSO · 의원 온라인 브랜딩">
-<meta property="og:description" content="원장님을 먼저 생각합니다. 의약품 CSO부터 병원 홈페이지·블로그, 환자 안내자료와 온라인 개원 지원까지.">
+<meta property="og:description" content="퍼스트유팜은 약사법에 따라 신고한 대구의 의약품 판촉영업자(CSO)입니다. 제약사 위탁으로 의료진께 전문의약품 정보를 전하고, 병원 온라인 브랜딩도 지원합니다.">
 <meta property="og:image" content="https://firstyoupharm.com/images/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -28,18 +28,24 @@
 {
  "@context":"https://schema.org",
  "@type":"Organization",
+ "@id":"https://firstyoupharm.com/#org",
  "name":"퍼스트유팜",
- "alternateName":"FIRST YOU PHARM",
+ "alternateName":["FIRST YOU PHARM","퍼스트 유팜"],
  "url":"https://firstyoupharm.com/",
  "logo":"https://firstyoupharm.com/images/logo.png",
- "description":"의약품 CSO를 주력으로 병원 홈페이지·블로그, 환자 안내자료와 온라인 개원 준비를 지원하는 기업",
+ "description":"약사법에 따라 신고한 대구의 의약품 판촉영업자(CSO). 제약사 위탁으로 의료진께 전문의약품 정보를 전하고, 병원 온라인 브랜딩도 지원한다.",
+ "disambiguatingDescription":"대구의 의약품 판촉영업자(CSO). 유비케어의 약국 프로그램 '유팜', 의약품 도매업체 '퍼스트팜'과 다른 회사",
  "slogan":"First You, First Mind",
- "foundingDate":"2021",
+ "foundingDate":"2021-07-12",
  "founder":{"@type":"Person","name":"이희광"},
  "telephone":"+82-70-7677-1777",
  "email":"contact@firstyoupharm.com",
  "taxID":"488-08-01700",
+ "knowsAbout":["의약품 판촉영업(CSO)","전문의약품 정보 제공","병원 온라인 브랜딩","더마 코스메틱"],
+ "areaServed":"대구광역시",
  "address":{"@type":"PostalAddress","streetAddress":"동부로30길 102-3, 1311호 (신천동, 올인워크)","addressLocality":"동구","addressRegion":"대구광역시","addressCountry":"KR"},
+ "contactPoint":{"@type":"ContactPoint","telephone":"+82-70-7677-1777","email":"contact@firstyoupharm.com","contactType":"customer service","availableLanguage":"ko","hoursAvailable":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"19:00"}},
+ "hasCredential":{"@type":"EducationalOccupationalCredential","name":"의약품 판촉영업자 신고 (약사법 제46조의2)","credentialCategory":"신고","recognizedBy":{"@type":"GovernmentOrganization","name":"대구광역시 동구보건소"}},
  "sameAs":["https://blog.naver.com/firstyoupharm","https://www.instagram.com/firstyoupharm/"]
 }
 </script>
@@ -555,6 +561,20 @@ html{scroll-padding-top:94px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
+
+/* ===== 2026-12 세부 페이지 연결 · 협력 제약사 ===== */
+.more-link{display:inline-flex;align-items:center;gap:6px;margin-top:22px;font-weight:700;color:var(--teal2);border-bottom:1px solid currentColor;padding-bottom:2px}
+.more-link:hover{color:var(--navy)}
+.partners{margin-top:64px;padding:36px 36px 32px;background:#fff;border:1px solid var(--line);border-radius:14px}
+.partners h3{margin:0 0 6px;font-size:1.15rem;color:var(--navy)}
+.partners>p{margin:0 0 20px;color:var(--muted);font-size:.95rem}
+.pchips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.pchips li{padding:7px 14px;border:1px solid var(--line);border-radius:999px;font-size:.92rem;background:var(--paper)}
+.pchips li.more{background:var(--navy);color:#fff;border-color:var(--navy);font-weight:700}
+.partners .pnote{margin:16px 0 0;font-size:.82rem;color:var(--muted)}
+.fpages{display:flex;flex-wrap:wrap;gap:6px 18px;margin:18px 0 6px}
+.fpages a{color:#c9d3dd}.fpages a:hover{color:#fff}
+@media (max-width:720px){.partners{padding:26px 20px}.pchips li{font-size:.86rem;padding:6px 12px}}
 </style>
 </head>
 <body>
@@ -670,12 +690,12 @@ html{scroll-padding-top:94px}
 <circle class="nd c" style="--j:28" cx="110.0" cy="240.0" r="3.2"/>
 </svg>
    <div class="float f2 rv r" style="--d:1.2s"><small>SINCE 2004</small><b>현장에서 쌓은 신뢰</b></div>
-   <div class="float f1 rv l" style="--d:1.4s"><small>FIELDS</small><b>전문의약품 · 의료기기</b></div>
+   <div class="float f1 rv l" style="--d:1.4s"><small>FIELDS</small><b>의약품 CSO · 병원 브랜딩</b></div>
   </div>
  </div>
  <div class="trust"><ul class="shell">
-  <li class="rv" style="--d:.1s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/></svg></span><div><b>판촉영업자 신고 수리</b><em class="mini">2024.10.19 시행 첫날</em><span>2024.10.19 · 제도 시행 첫날, 대구 동구보건소</span></div></li>
-  <li class="rv" style="--d:.2s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19V6a2 2 0 0 1 2-2h12v15H6a2 2 0 0 0-2 2"/><path d="M8 8h6"/></svg></span><div><b>법정 교육 이수</b><em class="mini">신규·보수교육</em><span>약사법에 따른 판촉영업자 신규·보수교육</span></div></li>
+  <li class="rv" style="--d:.1s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/></svg></span><div><b>판촉영업자 신고 수리</b><em class="mini">2024.10.19 신고제 시행일자</em><span>신고제 시행일(2024.10.19)자로 수리 · 대구광역시 동구보건소</span></div></li>
+  <li class="rv" style="--d:.2s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19V6a2 2 0 0 1 2-2h12v15H6a2 2 0 0 0-2 2"/><path d="M8 8h6"/></svg></span><div><b>법정 교육 이수</b><em class="mini">신규 2025 · 보수 2026</em><span>판촉영업자 신규교육(2025.06)·보수교육(2026.03) 수료</span></div></li>
   <li class="rv" style="--d:.3s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M5 7h14M7 7l-3 7a3 3 0 0 0 6 0zM17 7l-3 7a3 3 0 0 0 6 0z"/></svg></span><div><b>공정경쟁규약 준수</b><em class="mini">위탁사 CP 기준</em><span>위탁 제약사의 규약·CP 기준에 따른 영업</span></div></li>
  </ul></div>
 </section>
@@ -685,9 +705,9 @@ html{scroll-padding-top:94px}
   <div class="shead"><div class="rv"><span class="eyebrow">01 · At a glance</span><h2 id="t-about">숫자로 보는 퍼스트유팜</h2></div><p class="rv" style="--d:.15s"><span class="s">“처음 만나는 회사, 신뢰할 수 있을까?”</span><span class="s">그 답을 걸어온 길로 드리겠습니다.</span></p></div>
   <div class="nums">
    <div class="num rv" style="--d:0s"><strong><span class="count" data-to="2004">2004</span></strong><p>제약 영업 현장의 시작</p></div>
-   <div class="num rv" style="--d:.1s"><strong>전국 <span class="count" data-to="2">2</span><small>위</small></strong><p>드림파마 재직 시 영업 실적</p></div>
+   <div class="num rv" style="--d:.1s"><strong>연간 <span class="count" data-to="2">2</span><small>위</small></strong><p>드림파마 연간 영업실적 (2007 표창)</p></div>
    <div class="num rv" style="--d:.2s"><strong><span class="count" data-to="2021">2021</span></strong><p>퍼스트유팜 설립</p></div>
-   <div class="num rv" style="--d:.3s"><strong class="rx">R<small>x</small></strong><p>전문의약품 중심 · 의료기기</p></div>
+   <div class="num rv" style="--d:.3s"><strong><span class="count" data-to="83">83</span><small>곳</small></strong><p>함께하는 제약사</p></div>
   </div>
 
   <div class="hist">
@@ -695,12 +715,13 @@ html{scroll-padding-top:94px}
    <ol class="tl" id="tl">
     <li class="ph rv"><span class="phase p1">PHASE 1 · 대표의 현장 이력</span></li>
     <li class="rv"><span class="yr">2004</span><div><b>제약 영업 시작</b><span class="ds">드림파마(한화그룹) MR</span></div></li>
-    <li class="rv"><span class="yr">2006–14</span><div><b>우수사원 다수 · 전국 영업 2위 · 대구2소장</b><span class="ds">성과로 현장의 신뢰를 쌓은 시기</span></div></li>
+    <li class="rv"><span class="yr">2006–14</span><div><b>우수사원 · 연간 영업실적 2위 · 우수영업소</b><span class="ds">2006 우수사원, 2007 표창, 2011 우수영업소(대구 2소), 2014 10년 근속</span></div></li>
     <li class="rv"><span class="yr">2015</span><div><b>독립형 MR 활동</b><span class="ds">알보젠코리아의 드림파마 인수 이후</span></div></li>
     <li class="ph rv"><span class="phase">PHASE 2 · 퍼스트유팜</span></li>
-    <li class="key rv"><span class="yr">2021</span><div><b>퍼스트유팜 설립</b><span class="ds">17년 현장 경험을 회사로</span></div></li>
-    <li class="key rv"><span class="yr">2024</span><div><b>의약품 판촉영업자 신고 수리 · SCITON KOREA 파트너십</b><span class="ds">신고제 시행일(10.19) 수리 / 프리미엄 의료기기 분야 진출</span></div></li>
-    <li class="key rv"><span class="yr">2025</span><div><b>Schumitt Health Korea 파트너십</b><span class="ds">글로벌 헬스케어 네트워크 협력</span></div></li>
+    <li class="key rv"><span class="yr">2021</span><div><b>퍼스트유팜 설립</b><span class="ds">2021년 7월 대구 동구 · 17년 현장 경험을 회사로</span></div></li>
+    <li class="key rv"><span class="yr">2024</span><div><b>의약품 판촉영업자 신고 수리 · Sales Master 선정</b><span class="ds">신고제 시행일(2024.10.19)자 수리, 대구광역시 동구보건소</span></div></li>
+    <li class="key rv"><span class="yr">2025</span><div><b>Schumitt Health Korea 협력 · 신규교육 수료</b><span class="ds">판촉영업자 신규교육 24시간 (한국제약바이오협회)</span></div></li>
+    <li class="key rv"><span class="yr">2026</span><div><b>보수교육 수료 · 병원 온라인 사업 · IZEZE Lab 제휴</b><span class="ds">3월 보수교육, 5월 병원 홈페이지·블로그 제작, 9월 더마 코스메틱, 10월 메디컬정보 연재</span></div></li>
    </ol>
   </div>
  </div>
@@ -710,7 +731,8 @@ html{scroll-padding-top:94px}
  <div class="shell cert">
   <div class="certimg rv"><img src="images/cert.jpg" alt="퍼스트유팜 의약품 판촉영업자 신고증 (2024년 10월 19일, 대구광역시 동구보건소, 개인정보 일부 가림)" width="640" height="926" loading="lazy" decoding="async"></div>
   <div class="rv r" style="--d:.15s"><span class="eyebrow">Certified</span><h2 id="t-cert">신고하고, 교육받고,<br>정식으로 일합니다</h2>
-   <dl><dt>근거 법령</dt><dd>「약사법」 제46조의2 (의약품 판촉영업자 신고)</dd><dt>신고 수리일</dt><dd>2024년 10월 19일 · 대구광역시 동구보건소</dd><dt>상호 / 대표</dt><dd>퍼스트유팜 / 이희광</dd><dt>영업소</dt><dd>대구광역시 동구 동부로30길 102-3, 1311호</dd></dl>
+   <dl><dt>근거 법령</dt><dd>「약사법」 제46조의2 (의약품 판촉영업자 신고)</dd><dt>신고 수리</dt><dd>신고제 시행일(2024.10.19)자 · 대구광역시 동구보건소</dd><dt>법정 교육</dt><dd>신규교육 2025.06.16 · 보수교육 2026.03.29 수료 (한국제약바이오협회)</dd><dt>상호 / 대표</dt><dd>퍼스트유팜 / 이희광 (개인사업자)</dd><dt>영업소</dt><dd>대구광역시 동구 동부로30길 102-3, 1311호</dd></dl>
+   <a class="more-link" href="/cso/compliance/">신고·교육 자세히 보기 <span aria-hidden="true">→</span></a>
   </div>
  </div>
 </section>
@@ -728,6 +750,15 @@ html{scroll-padding-top:94px}
    <article class="card rv" style="--d:.24s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg></span><h3>필요한 순간, 바로</h3><p>문의와 자료 요청에는 담당자가 직접 답합니다. 원장님이 필요하신 때를 놓치지 않겠습니다.</p></article>
   </div>
   <div class="dots" id="d1" aria-hidden="true"><i></i><i></i><i></i></div>
+  <a class="more-link" href="/cso/">CSO 업무 자세히 보기 <span aria-hidden="true">→</span></a>
+  <div class="partners rv">
+   <h3>함께하는 제약사 83곳</h3>
+   <p>퍼스트유팜이 판촉 업무를 위탁받아 정보를 전하는 제약사입니다. (2026년 12월 기준)</p>
+   <ul class="pchips">
+    <li>셀트리온</li><li>보령</li><li>일동제약</li><li>동국제약</li><li>대원제약</li><li>신풍제약</li><li>동구바이오제약</li><li>대화제약</li><li>JW중외제약</li><li>제일약품</li><li>휴온스</li><li>안국약품</li><li>한올바이오파마</li><li>유유제약</li><li>경동제약</li><li>국제약품</li><li>동성제약</li><li>삼성제약</li><li>코오롱제약</li><li>경보제약</li><li>명문제약</li><li>신일제약</li><li>HLB제약</li><li>대웅바이오</li><li class="more">외 59곳</li>
+   </ul>
+   <p class="pnote">목록에 있는 제약사의 제품이라도 쓸지 말지는 각 의료기관이 검토해 정합니다.</p>
+  </div>
  </div>
 </section>
 
@@ -784,12 +815,12 @@ html{scroll-padding-top:94px}
    <p class="biz-lead">CSO는 퍼스트유팜의 주력 사업입니다.<br>원장님께 필요한 온라인 브랜딩과 병원 운영 지원은 독립 서비스로 제공합니다.</p>
   </div>
   <div class="biz-grid">
-   <article class="biz-card biz-core"><span class="biz-num">01 · CORE BUSINESS</span><h3>의약품 CSO</h3><p>정확한 제품정보와 공급 현황을 전하고, 문의 이후의 확인까지 이어갑니다.</p><ul><li>허가사항·공식 자료 기반 제품 설명</li><li>품절·공급 이슈 확인과 정보 전달</li><li>제약사 문의 및 자료 소통</li></ul><a class="biz-link" href="#work">CSO 업무 자세히 보기 <span aria-hidden="true">↗</span></a></article>
+   <article class="biz-card biz-core"><span class="biz-num">01 · CORE BUSINESS</span><h3>의약품 CSO</h3><p>정확한 제품정보와 공급 현황을 전하고, 문의 이후의 확인까지 이어갑니다.</p><ul><li>허가사항·공식 자료 기반 제품 설명</li><li>품절·공급 이슈 확인과 정보 전달</li><li>제약사 문의 및 자료 소통</li></ul><a class="biz-link" href="/cso/">CSO 업무 자세히 보기 <span aria-hidden="true">↗</span></a></article>
    <article class="biz-card"><span class="biz-num">02 · DIGITAL BRANDING</span><h3>온라인 브랜딩</h3><p>병원의 공식 정보를 정리하고, 환자가 궁금해하는 질문에 답하는 채널을 만듭니다.</p><ul><li>진료·검사·의료진 중심 공식 홈페이지</li><li>네이버 블로그 기획·원고·이미지 제작</li><li>플레이스·검색정보 일치 여부 점검</li></ul><a class="biz-link" href="#digital">제작·관리 범위 보기 <span aria-hidden="true">↗</span></a></article>
-   <article class="biz-card"><span class="biz-num">03 · OPERATIONS SUPPORT</span><h3>병원 운영 지원</h3><p>반복되는 안내 업무를 줄일 수 있도록 병원에서 바로 쓰는 자료를 제작합니다.</p><ul><li>검사 준비·진료시간·주차 안내문</li><li>휴진 공지와 원내 게시물</li><li>직원용 전화 응대 FAQ·공유자료</li></ul><a class="biz-link" href="#contact">안내자료 제작 문의 <span aria-hidden="true">↗</span></a></article>
-   <article class="biz-card"><span class="biz-num">04 · ONLINE OPENING</span><h3>온라인 개원 지원</h3><p>개원과 이전 시, 환자가 처음 찾는 정보를 일관된 병원 브랜드로 준비합니다.</p><ul><li>홈페이지·블로그 초기 구성</li><li>플레이스·길찾기 정보 점검</li><li>주소·전화·진료시간 변경 반영</li></ul><a class="biz-link" href="#contact">개원·이전 준비 문의 <span aria-hidden="true">↗</span></a></article>
+   <article class="biz-card"><span class="biz-num">03 · OPERATIONS SUPPORT</span><h3>병원 운영 지원</h3><p>반복되는 안내 업무를 줄일 수 있도록 병원에서 바로 쓰는 자료를 제작합니다.</p><ul><li>검사 준비·진료시간·주차 안내문</li><li>휴진 공지와 원내 게시물</li><li>직원용 전화 응대 FAQ·공유자료</li></ul></article>
+   <article class="biz-card"><span class="biz-num">04 · ONLINE OPENING</span><h3>온라인 개원 지원</h3><p>개원과 이전 시, 환자가 처음 찾는 정보를 일관된 병원 브랜드로 준비합니다.</p><ul><li>홈페이지·블로그 초기 구성</li><li>플레이스·길찾기 정보 점검</li><li>주소·전화·진료시간 변경 반영</li></ul></article>
   </div>
-  <p class="biz-note">각 서비스는 제공 범위와 견적을 별도로 안내합니다. 의료정보는 병원 검수·승인 후 공개하며, 인쇄·시설 등 외부 전문업체 업무는 별도로 협의합니다.</p>
+  <p class="biz-note">의료정보는 병원 검수·승인 후 공개하며, 인쇄·시설 등 외부 전문업체 업무는 별도로 협의합니다.</p>
  </div>
 </section>
 
@@ -803,18 +834,16 @@ html{scroll-padding-top:94px}
   <div class="search-note"><h3>AI 검색 대응도, 정확한 병원정보에서 시작합니다.</h3><p>공식 페이지의 검색 접근성과 정보 구조를 점검하고, 홈페이지·블로그·플레이스의 정보가 일치하도록 관리합니다.</p></div>
   <h3 class="process-title">기획부터 공개 이후 관리까지</h3>
   <ol class="biz-process"><li><b>01</b><strong>상담·범위 확인</strong><span>현재 채널과 필요한 업무 확인</span></li><li><b>02</b><strong>정보 정리·제작</strong><span>실제 진료정보를 바탕으로 구성</span></li><li><b>03</b><strong>병원 검수·공개</strong><span>내용 승인 후 모바일·링크 점검</span></li><li><b>04</b><strong>변경정보 관리</strong><span>계약 범위에 따라 수정·점검</span></li></ol>
-  <div class="biz-actions"><a class="btn" href="#portfolio">제작 범위 보기</a><a class="btn ghost" href="#contact">우리 병원에 필요한 업무 상담</a></div>
  </div>
 </section>
 
 <section class="sec portfolio" id="portfolio" aria-labelledby="t-portfolio">
  <div class="shell">
-  <div class="biz-intro"><span class="eyebrow">07 · Our approach</span><h2 id="t-portfolio">필요한 결과물을,<br>분명한 범위로 안내합니다.</h2><p class="biz-lead">퍼스트유팜 공식 홈페이지에서 자체 제작 방식을 확인하고, 필요한 서비스의 범위를 상담하실 수 있습니다.</p></div>
+  <div class="biz-intro"><span class="eyebrow">07 · Our approach</span><h2 id="t-portfolio">필요한 결과물을,<br>분명한 범위로 안내합니다.</h2><p class="biz-lead">퍼스트유팜은 병원 홈페이지·블로그 제작 사업을 하고 있습니다.<br>지금 보고 계신 공식 홈페이지도 직접 기획하고 운영합니다.</p></div>
   <div class="work-grid">
-   <article class="work-card"><span class="biz-num">CORPORATE WEBSITE</span><h3>퍼스트유팜</h3><p class="work-sub">CSO 전문성과 신뢰를 전하는 기업 홈페이지</p><ul><li>대표의 현장 이력과 회사 연혁 구분</li><li>신고·교육·신뢰 원칙 안내</li><li>공식 채널과 상담 동선 구성</li></ul><a class="biz-link" href="#top">지금 보고 계신 홈페이지 <span aria-hidden="true">↑</span></a></article>
-   <article class="work-card"><span class="biz-num">SERVICE SCOPE</span><h3>목적에 맞춘 제작 범위</h3><p class="work-sub">상담을 통해 필요한 결과물을 구체화합니다.</p><ul><li>공식 홈페이지의 진료·방문 안내 구성</li><li>블로그 기획·원고·이미지 제작</li><li>환자 안내문·원내 공지물 구성</li></ul><a class="biz-link" href="#contact">제작 범위 상담하기 <span aria-hidden="true">↗</span></a></article>
+   <article class="work-card"><span class="biz-num">CORPORATE WEBSITE</span><h3>퍼스트유팜</h3><p class="work-sub">CSO 전문성과 신뢰를 전하는 기업 홈페이지</p><ul><li>대표의 현장 이력과 회사 연혁 구분</li><li>신고·교육·신뢰 원칙 안내</li><li>공식 채널과 연락처 동선 구성</li></ul><a class="biz-link" href="#top">지금 보고 계신 홈페이지 <span aria-hidden="true">↑</span></a></article>
+   <article class="work-card"><span class="biz-num">SERVICE SCOPE</span><h3>목적에 맞춘 제작 범위</h3><p class="work-sub">병원이 확인한 진료정보를 바탕으로 구성합니다.</p><ul><li>공식 홈페이지의 진료·방문 안내 구성</li><li>블로그 기획·원고·이미지 제작</li><li>환자 안내문·원내 공지물 구성</li></ul></article>
   </div>
-  <p class="biz-note">병원별 진료정보와 필요한 업무를 확인한 뒤 제작 범위와 견적을 개별 안내합니다.</p>
  </div>
 </section>
 
@@ -825,6 +854,7 @@ html{scroll-padding-top:94px}
   <dl class="cpanel rv r" style="--d:.15s">
    <div class="crow"><dt>대표전화</dt><dd><a href="tel:070-7677-1777">070-7677-1777 <span>전화 걸기</span></a></dd></div>
    <div class="crow"><dt>이메일</dt><dd><a href="mailto:contact@firstyoupharm.com">contact@firstyoupharm.com <span>메일 쓰기</span></a></dd></div>
+   <div class="crow"><dt>운영시간</dt><dd>평일 09:00 ~ 19:00</dd></div>
    <div class="crow"><dt>주소</dt><dd>대구광역시 동구 동부로30길 102-3, 1311호<br><span class="sub">(신천동, 올인워크)</span></dd></div>
    <div class="crow way"><dt>오시는 길</dt><dd><p class="hint">벤처밸리네거리(구 MBC네거리) 인근 · 동대구세무서가 있는 올인워크 건물</p>
     <div class="maps"><a class="mapbtn nv" href="https://map.naver.com/p/search/%EB%8C%80%EA%B5%AC%20%EB%8F%99%EA%B5%AC%20%EB%8F%99%EB%B6%80%EB%A1%9C30%EA%B8%B8%20102-3" target="_blank" rel="noopener"><i>N</i>네이버 지도</a><a class="mapbtn kk" href="https://map.kakao.com/link/search/%EB%8C%80%EA%B5%AC%20%EB%8F%99%EA%B5%AC%20%EB%8F%99%EB%B6%80%EB%A1%9C30%EA%B8%B8%20102-3" target="_blank" rel="noopener"><i>K</i>카카오맵</a></div></dd></div>
@@ -836,8 +866,9 @@ html{scroll-padding-top:94px}
 <footer class="footer">
  <div class="shell">
   <img src="images/logo-white.png" loading="lazy" decoding="async" alt="FIRST YOU PHARM" width="480" height="139">
-  <p>상호 퍼스트유팜<span class="sep">|</span>대표 이희광<span class="sep">|</span>사업자등록번호 488-08-01700</p>
-  <p>의약품 판촉영업자 신고 2024.10.19 (대구광역시 동구보건소)</p>
+  <nav class="fpages" aria-label="세부 페이지"><a href="/about/">회사소개</a><a href="/cso/">CSO 업무</a><a href="/cso/compliance/">신고·교육</a><a href="/faq/">자주 묻는 질문</a><a href="/contact/">연락처·오시는 길</a></nav>
+  <p>상호 퍼스트유팜<span class="sep">|</span>대표 이희광<span class="sep">|</span>사업자등록번호 488-08-01700 (개인사업자)<span class="sep">|</span>통신판매업 제2025-대구동구-0175호</p>
+  <p>의약품 판촉영업자 신고: 신고제 시행일(2024.10.19)자 수리, 대구광역시 동구보건소</p>
   <p>대구광역시 동구 동부로30길 102-3, 1311호(신천동, 올인워크)<span class="sep">|</span>Tel 070-7677-1777<span class="sep">|</span>contact@firstyoupharm.com</p>
   <nav class="footer-social" aria-label="퍼스트유팜 공식 SNS"><span class="footer-social-title">공식 채널</span><a class="footer-social-link" href="https://blog.naver.com/firstyoupharm" target="_blank" rel="noopener noreferrer" aria-label="퍼스트유팜 네이버 블로그, 새 탭"><svg aria-hidden="true" viewbox="0 0 32 32"><rect fill="#03C75A" height="32" rx="8" width="32"></rect><path d="M7 9.5h18a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7.2L15 24.8 13.4 21.5H7a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2z" fill="#fff"></path><text fill="#03C75A" font-family="Arial,Helvetica,sans-serif" font-size="7.6" font-weight="700" text-anchor="middle" x="16" y="18.7">blog</text></svg><span>네이버 블로그</span></a><a class="footer-social-link" href="https://www.instagram.com/firstyoupharm/" target="_blank" rel="noopener noreferrer" aria-label="퍼스트유팜 인스타그램, 새 탭"><svg aria-hidden="true" viewbox="0 0 32 32"><defs><radialgradient cx="30%" cy="107%" id="ig" r="150%"><stop offset="0" stop-color="#fdf497"></stop><stop offset=".05" stop-color="#fdf497"></stop><stop offset=".45" stop-color="#fd5949"></stop><stop offset=".6" stop-color="#d6249f"></stop><stop offset=".9" stop-color="#285AEB"></stop></radialgradient></defs><rect fill="url(#ig)" height="32" rx="8" width="32"></rect><rect fill="none" height="16" rx="4.6" stroke="#fff" stroke-width="2" width="16" x="8" y="8"></rect><circle cx="16" cy="16" fill="none" r="3.8" stroke="#fff" stroke-width="2"></circle><circle cx="20.6" cy="11.4" fill="#fff" r="1.15"></circle></svg><span>인스타그램</span></a></nav>
   <div class="fbottom"><a class="copy" href="https://firstyoupharm-medimap.firebaseapp.com/" target="_blank" rel="nofollow noopener noreferrer">© <span id="yr">2026</span> FIRST YOU PHARM. All rights reserved.</a><a class="slogan" href="proposal/" rel="nofollow noopener" aria-label="First You, First Mind">First You, First Mind</a></div>
