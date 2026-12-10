@@ -1,0 +1,57 @@
+name: Instagram feed
+
+on:
+  schedule:
+    - cron: '17 21 * * *'   # 매일 한국시간 06:17
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instagram-feed
+  cancel-in-progress: false
+
+jobs:
+  feed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GH_PAT || github.token }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Pillow
+        run: pip install --quiet "pillow>=11,<13"
+
+      - name: Refresh token (월요일 또는 수동 실행)
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ -z "$IG_TOKEN" ] || [ -z "$GH_TOKEN" ]; then echo "IG_TOKEN 또는 GH_PAT 없음 - 갱신 건너뜀"; exit 0; fi
+          if [ "$(date -u +%u)" != "7" ] && [ "$EVENT" != "workflow_dispatch" ]; then echo "갱신일 아님"; exit 0; fi
+          python scripts/instagram_feed.py refresh "$RUNNER_TEMP/ig_token"
+          if [ -s "$RUNNER_TEMP/ig_token" ]; then
+            gh secret set IG_TOKEN --repo "$GITHUB_REPOSITORY" < "$RUNNER_TEMP/ig_token"
+            rm -f "$RUNNER_TEMP/ig_token"
+          fi
+
+      - name: Update gallery
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: python scripts/instagram_feed.py fetch
+
+      - name: Commit if changed
+        run: |
+          git add -A -- index.html $( [ -d images/ig ] && echo images/ig )
+          if git diff --cached --quiet; then echo "변경 없음"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "instagram: 최신 게시물 갱신"
+          git push
