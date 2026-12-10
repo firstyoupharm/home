@@ -1,6 +1,9 @@
 """퍼스트유팜 홈페이지 인스타그램 갤러리 자동 갱신.
 
 GitHub Actions에서 실행한다.
+토큰 두 종류를 모두 받는다.
+  - 통합 로그인(Unified login) 토큰(EAA…): graph.facebook.com, 2026년 이후 새 앱의 기본 방식
+  - Instagram 로그인 토큰(IG…): graph.instagram.com, 60일마다 refresh 필요
   python scripts/instagram_feed.py fetch    -> 최신 게시물 6개로 index.html 갤러리와 images/ig/ 갱신
   python scripts/instagram_feed.py refresh  -> 장기 토큰을 60일 연장하고 새 토큰을 파일로 저장
 
@@ -23,7 +26,8 @@ COUNT = 6
 WIDTH, HEIGHT = 480, 600  # 4:5
 START, END = '<!--IG:START-->', '<!--IG:END-->'
 PROFILE = 'https://www.instagram.com/firstyoupharm/'
-API = 'https://graph.instagram.com'
+API_IG = 'https://graph.instagram.com'
+API_FB = 'https://graph.facebook.com'
 TYPE_LABEL = {'VIDEO': '릴스', 'CAROUSEL_ALBUM': '카드뉴스', 'IMAGE': '이미지'}
 
 
@@ -85,11 +89,32 @@ def render(items):
             f'   <ul class="iggrid">{"".join(lis)}</ul>\n  </div>\n  {END}')
 
 
+def mode(token):
+    m = os.environ.get('IG_API', '').strip().lower()
+    if m in ('unified', 'instagram'):
+        return m
+    return 'instagram' if token.startswith('IG') else 'unified'
+
+
+def media_url(token):
+    fields = 'id,caption,media_type,media_url,thumbnail_url,permalink,timestamp'
+    if mode(token) == 'instagram':
+        q = urllib.parse.urlencode({'fields': fields, 'limit': COUNT, 'access_token': token})
+        return f'{API_IG}/me/media?{q}'
+    ig_id = os.environ.get('IG_USER_ID', '').strip()
+    if not ig_id:
+        q = urllib.parse.urlencode({'fields': 'id,username', 'access_token': token})
+        accts = get_json(f'{API_FB}/me/assigned_instagram_accounts?{q}').get('data', [])
+        if not accts:
+            raise SystemExit('토큰에 연결된 인스타 계정이 없습니다.')
+        pick = next((a for a in accts if a.get('username') == 'firstyoupharm'), accts[0])
+        ig_id = pick['id']
+    q = urllib.parse.urlencode({'fields': fields, 'limit': COUNT, 'access_token': token})
+    return f'{API_FB}/{ig_id}/media?{q}'
+
+
 def fetch(token):
-    q = urllib.parse.urlencode({
-        'fields': 'id,caption,media_type,media_url,thumbnail_url,permalink,timestamp',
-        'limit': COUNT, 'access_token': token})
-    data = get_json(f'{API}/me/media?{q}').get('data', [])[:COUNT]
+    data = get_json(media_url(token)).get('data', [])[:COUNT]
     if not data:
         raise SystemExit('게시물을 받지 못했습니다. 갤러리를 바꾸지 않습니다.')
     IMG_DIR.mkdir(parents=True, exist_ok=True)
@@ -122,9 +147,12 @@ def write_index(block):
 
 
 def refresh(token, out_path):
+    if mode(token) != 'instagram':
+        print('통합 로그인 토큰은 이 방식으로 연장하지 않습니다. 건너뜁니다.')
+        return
     q = urllib.parse.urlencode({'grant_type': 'ig_refresh_token', 'access_token': token})
     try:
-        r = get_json(f'{API}/refresh_access_token?{q}')
+        r = get_json(f'{API_IG}/refresh_access_token?{q}')
     except SystemExit as e:  # 갱신 실패는 경고만 하고 다음 주에 다시 시도
         print(f'::warning::토큰 갱신 실패: {e}')
         return
