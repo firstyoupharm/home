@@ -544,6 +544,15 @@ html{scroll-padding-top:94px}
 .biz-process b{display:block;font-family:var(--serif);font-size:1.5rem;color:var(--teal)}
 .biz-process strong{display:block;margin:8px 0 6px;font-size:1rem}
 .biz-process span{font-size:.9rem;color:var(--muted)}
+.work-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.steps5{grid-template-columns:repeat(5,minmax(0,1fr));margin-top:22px}
+.steps-head{margin:56px 0 0;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px}.steps-head h3{margin:0;font-size:1.3rem;color:var(--navy)}.steps-head p{margin:0;color:var(--muted);font-size:.95rem}
+.rules,.principles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;list-style:none;padding:0;margin:22px 0 0}
+.rules li,.principles li{border:1px solid var(--line);border-radius:10px;padding:18px 20px;background:#fff}
+.rules b,.principles b{display:block;color:var(--navy);margin-bottom:4px}.rules span,.principles span{font-size:.92rem;color:var(--muted)}
+.principles-lead{color:var(--muted);margin:6px 0 0}
+.flowline{margin:24px 0 0;padding:14px 20px;border-radius:10px;background:var(--mint);color:var(--navy);font-weight:600;font-size:.95rem;line-height:1.7}.flowline b{margin-right:8px;color:var(--teal2)}
+.feeds-title{margin:56px 0 0;font-size:1.3rem;color:var(--navy)}
 .biz-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:36px}
 .portfolio{background:#fff;border-top:1px solid var(--line)}
 .work-card{background:var(--paper);border:0;padding:36px}
@@ -560,6 +569,7 @@ html{scroll-padding-top:94px}
  .biz-intro{margin-bottom:30px}
  .biz-lead{font-size:1rem}
  .biz-process{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 18px}
+ .rules,.principles{grid-template-columns:1fr}
  .portfolio-blog{align-items:flex-start;flex-direction:column;gap:20px}
  .search-note{padding-left:18px}
  .biz-actions .btn{width:100%;justify-content:center}
@@ -594,14 +604,14 @@ html{scroll-padding-top:94px}
     <a class="sico" href="https://www.instagram.com/firstyoupharm/" target="_blank" rel="noopener" aria-label="퍼스트유팜 인스타그램 (새 창)" title="인스타그램"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><radialGradient id="ig" cx="30%" cy="107%" r="150%"><stop offset="0" stop-color="#fdf497"/><stop offset=".05" stop-color="#fdf497"/><stop offset=".45" stop-color="#fd5949"/><stop offset=".6" stop-color="#d6249f"/><stop offset=".9" stop-color="#285AEB"/></radialGradient></defs><rect width="32" height="32" rx="8" fill="url(#ig)"/><rect x="8" y="8" width="16" height="16" rx="4.6" fill="none" stroke="#fff" stroke-width="2"/><circle cx="16" cy="16" r="3.8" fill="none" stroke="#fff" stroke-width="2"/><circle cx="20.6" cy="11.4" r="1.15" fill="#fff"/></svg></a>
    </div>
    <nav class="nav" aria-label="주요 메뉴">
-    <a href="#about" data-n="about">회사소개</a><a href="#work" data-n="work">CSO 소개</a><a href="#promise" data-n="promise">신뢰 원칙</a><a href="#beyond" data-n="beyond">의원 지원</a><a href="#portfolio" data-n="portfolio">제작 안내</a>
+    <a href="#about" data-n="about">회사소개</a><a href="#work" data-n="work">CSO 소개</a><a href="#promise" data-n="promise">신뢰 원칙</a><a href="#beyond" data-n="beyond">사업 분야</a><a href="#portfolio" data-n="portfolio">공식 채널</a>
    </nav>
    <a class="hcta" href="#contact">문의하기</a>
    <button class="mtoggle" id="mt" aria-expanded="false" aria-controls="mn" aria-label="메뉴 열기"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M3 12h18M3 18h18" stroke-linecap="round"/></svg></button>
   </div>
  </div>
- <nav class="chapter-nav" id="chapter-nav" aria-label="섹션 바로가기"><a href="#about" data-n="about">회사소개</a><a href="#work" data-n="work">CSO 소개</a><a href="#promise" data-n="promise">신뢰 원칙</a><a href="#beyond" data-n="beyond">의원 지원</a><a href="#portfolio" data-n="portfolio">제작 안내</a><a href="#contact" data-n="contact">문의</a></nav>
- <nav class="mnav" id="mn" aria-label="모바일 전체 메뉴"><a href="#about" data-n="about">회사소개</a><a href="#work" data-n="work">CSO 소개</a><a href="#promise" data-n="promise">신뢰 원칙</a><a href="#beyond" data-n="beyond">의원 지원</a><a href="#portfolio" data-n="portfolio">제작 안내</a><a href="#contact" data-n="contact">문의</a></nav>
+ <nav class="chapter-nav" id="chapter-nav" aria-label="섹션 바로가기"><a href="#about" data-n="about">회사소개</a><a href="#work" data-n="work">CSO 소개</a><a href="#promise" data-n="promise">신뢰 원칙</a><a href="#beyond" data-n="beyond">사업 분야</a><a href="#portfolio" data-n="portfolio">공식 채널</a><a href="#contact" data-n="contact">문의</a></nav>
+ <nav class="mnav" id="mn" aria-label="모바일 전체 메뉴"><a href="#about" data-n="about">회사소개</a><a href="#work" data-n="work">CSO 소개</a><a href="#promise" data-n="promise">신뢰 원칙</a><a href="#beyond" data-n="beyond">사업 분야</a><a href="#portfolio" data-n="portfolio">공식 채널</a><a href="#contact" data-n="contact">문의</a></nav>
 </header>
 
 <main id="main">
@@ -609,8 +619,8 @@ html{scroll-padding-top:94px}
  <div class="shell hero-grid">
   <div>
    <h1><span class="line"><span style="--d:.1s">원장님을 먼저 생각하는</span></span><span class="line"><span style="--d:.25s"><em>CSO 전문기업,</em></span></span><span class="line"><span style="--d:.4s">퍼스트유팜입니다</span></span></h1>
-   <p class="lead rv" style="--d:.55s"><span class="s">제약사로부터 판매촉진 업무를 위탁받아 원장님께 전문의약품 정보를 정확하게 전합니다.</span><span class="s">2004년 제약 영업 현장에서 시작한 경험으로,</span><span class="s">필요한 정보만 간결하게.</span><span class="hero-support">의약품 CSO를 중심으로, 병원의 온라인 브랜딩과 환자 안내까지 함께합니다.</span></p>
-   <div class="btns rv" style="--d:.7s"><a class="btn" href="#about">퍼스트유팜 알아보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a><a class="btn ghost" href="#beyond">의원 지원 서비스</a></div>
+   <p class="lead rv" style="--d:.55s"><span class="s">제약사로부터 판매촉진 업무를 위탁받아 원장님께 전문의약품 정보를 정확하게 전합니다.</span><span class="s">2004년 제약 영업 현장에서 시작한 경험으로,</span><span class="s">필요한 정보만 간결하게.</span><span class="hero-support">의약품 CSO를 중심으로 더마 코스메틱, 병원 온라인 브랜딩, 운영·개원 지원까지 진료실 밖의 일을 함께합니다.</span></p>
+   <div class="btns rv" style="--d:.7s"><a class="btn" href="#about">퍼스트유팜 알아보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a><a class="btn ghost" href="#beyond">4개 사업 분야</a></div>
   </div>
   <div class="visual">
    <svg class="mol" viewBox="0 0 700 640" aria-hidden="true">
@@ -695,7 +705,7 @@ html{scroll-padding-top:94px}
 <circle class="nd c" style="--j:28" cx="110.0" cy="240.0" r="3.2"/>
 </svg>
    <div class="float f2 rv r" style="--d:1.2s"><small>2004년 제약영업 시작</small><b>현장에서 쌓은 신뢰</b></div>
-   <div class="float f1 rv l" style="--d:1.4s"><small>FIELDS</small><b>의약품 CSO · 병원 브랜딩</b></div>
+   <div class="float f1 rv l" style="--d:1.4s"><small>4 FIELDS</small><b>CSO · 더마 · 브랜딩 · 운영 지원</b></div>
   </div>
  </div>
  <div class="trust"><ul class="shell">
@@ -709,22 +719,24 @@ html{scroll-padding-top:94px}
  <div class="shell">
   <div class="shead"><div class="rv"><span class="eyebrow">01 · At a glance</span><h2 id="t-about">숫자로 보는 퍼스트유팜</h2></div><p class="rv" style="--d:.15s"><span class="s">“처음 만나는 회사, 신뢰할 수 있을까?”</span><span class="s">그 답을 걸어온 길로 드리겠습니다.</span></p></div>
   <div class="nums">
-   <div class="num rv" style="--d:0s"><strong><span class="count" data-to="2004">2004</span></strong><p>제약 영업 현장의 시작</p></div>
-   <div class="num rv" style="--d:.1s"><strong>연간 <span class="count" data-to="2">2</span><small>위</small></strong><p>드림파마 연간 영업실적 (2007 표창)</p></div>
-   <div class="num rv" style="--d:.2s"><strong><span class="count" data-to="2021">2021</span></strong><p>퍼스트유팜 설립</p></div>
-   <div class="num rv" style="--d:.3s"><strong><span class="count" data-to="83">83</span><small>곳</small></strong><p>함께하는 제약사</p></div>
+   <div class="num rv" style="--d:0s"><strong><span class="count" data-to="2004">2004</span></strong><p>제약영업 현장 시작 (대표)</p></div>
+   <div class="num rv" style="--d:.1s"><strong><span class="count" data-to="2021">2021</span></strong><p>퍼스트유팜 설립 (7월, 대구)</p></div>
+   <div class="num rv" style="--d:.2s"><strong><span class="count" data-to="83">83</span><small>곳</small></strong><p>함께하는 제약사</p></div>
+   <div class="num rv" style="--d:.3s"><strong><span class="count" data-to="4">4</span><small>개</small></strong><p>사업 분야</p></div>
   </div>
 
   <div class="hist">
-   <div class="hist-intro rv l"><span class="eyebrow">History</span><h2>현장에서 시작해,<br>회사가 되기까지</h2><p><span class="s">퍼스트유팜의 출발점은 2004년, 한 사람의 제약 영업 현장입니다.</span><span class="s">현장에서 성과로 증명한 경험이 지금 퍼스트유팜이 일하는 방식의 기준입니다.</span></p></div>
+   <div class="hist-intro rv l"><span class="eyebrow">History</span><h2>현장에서 시작해,<br>회사가 되기까지</h2><p><span class="s">2004년 진료실 앞에서 시작해, 2021년 회사가 되었습니다.</span><span class="s">대표의 현장 이력과 퍼스트유팜의 연혁을 나눠 적었습니다. 모두 상장·표창장·신고증으로 확인한 내용입니다.</span></p></div>
    <ol class="tl" id="tl">
-    <li class="ph rv"><span class="phase p1">PHASE 1 · 대표의 현장 이력</span></li>
+    <li class="ph rv"><span class="phase p1">2004–2015 · 대표의 현장 이력</span></li>
     <li class="rv"><span class="yr">2004</span><div><b>제약 영업 시작</b><span class="ds">드림파마(한화그룹) MR</span></div></li>
     <li class="rv"><span class="yr">2006–14</span><div><b>우수사원 · 연간 영업실적 2위 · 우수영업소</b><span class="ds">2006 우수사원, 2007 표창, 2011 우수영업소(대구 2소), 2014 10년 근속</span></div></li>
     <li class="rv"><span class="yr">2015</span><div><b>독립형 MR 활동</b><span class="ds">알보젠코리아의 드림파마 인수 이후</span></div></li>
-    <li class="ph rv"><span class="phase">PHASE 2 · 퍼스트유팜</span></li>
+    <li class="ph rv"><span class="phase">2017–2024 · 회사가 되기까지</span></li>
+    <li class="rv"><span class="yr">2017</span><div><b>메디시티 대구 SNS홍보단 「메디터」 1기</b><span class="ds">대구광역시 위촉·수료 · 의료 정보를 온라인으로 알리는 일의 시작</span></div></li>
     <li class="key rv"><span class="yr">2021</span><div><b>퍼스트유팜 설립</b><span class="ds">2021년 7월 대구 동구 · 17년 현장 경험을 회사로</span></div></li>
     <li class="key rv"><span class="yr">2024</span><div><b>의약품 판촉영업자 신고 수리 · Sales Master 선정</b><span class="ds">신고제 시행일(2024.10.19)자 수리, 대구광역시 동구보건소</span></div></li>
+    <li class="ph rv"><span class="phase">2025–2026 · 네 분야로 확장</span></li>
     <li class="key rv"><span class="yr">2025</span><div><b>Schumitt Health Korea 협력 · 신규교육 수료</b><span class="ds">판촉영업자 신규교육 24시간 (한국제약바이오협회)</span></div></li>
     <li class="key rv"><span class="yr">2026</span><div><b>보수교육 수료 · 병원 온라인 사업 · IZEZE Lab 제휴</b><span class="ds">3월 보수교육, 5월 병원 홈페이지·블로그 제작, 9월 더마 코스메틱, 10월 메디컬정보 연재</span></div></li>
    </ol>
@@ -749,7 +761,9 @@ html{scroll-padding-top:94px}
    <div class="cso-l"><small>CONTRACT SALES ORGANIZATION</small><h3>CSO</h3><p>의약품 판촉영업자</p></div>
    <div class="cso-r"><strong>제약사의 판매촉진 업무를 위탁받아 수행하는 전문기업</strong><p>약사법에 따라 신고한 판촉영업자로서, 허가사항과 근거 자료를 바탕으로 의약품 정보를 전합니다. <b>처방은 원장님 고유의 전문 영역입니다.</b> 퍼스트유팜은 그 판단을 존중하며, 판단에 필요한 정확한 정보로 곁에 있겠습니다.</p></div>
   </div>
-  <div class="cards swipe" data-dots="d1">
+  <div class="steps-head rv"><h3>기본에 충실함이 신뢰입니다</h3><p>모든 품목을 매번 같은 다섯 단계로 확인합니다. 처방 판단은 원장님, 발주 판단은 약국의 몫으로 남기고 그 사이의 정보와 확인을 맡습니다.</p></div>
+  <ol class="biz-process steps5 rv"><li><b>1</b><strong>정보 전달</strong><span>허가사항·공식 자료로만 설명</span></li><li><b>2</b><strong>원장님 검토</strong><span>질문에 근거로 답변, 결정은 원장님</span></li><li><b>3</b><strong>약국 안내</strong><span>품목·규격과 준비 정보 전달</span></li><li><b>4</b><strong>공급 확인</strong><span>품절·재입고를 공식 확인으로 구분</span></li><li><b>5</b><strong>결과 보고</strong><span>입고·변동 사항을 다시 보고</span></li></ol>
+  <div class="cards swipe" data-dots="d1" style="margin-top:48px">
    <article class="card rv" style="--d:0s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 3h6M10 3v5.5L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9.5V3"/><path d="M7.5 14h9"/></svg></span><h3>정확한 제품 정보</h3><p>허가사항과 근거 자료를 바탕으로, 필요한 만큼 간결하게 설명드립니다.</p></article>
    <article class="card rv" style="--d:.12s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h12l4 4v12H4z"/><path d="M8 12h8M8 16h5M8 8h4"/></svg></span><h3>제도 · 보험 정보</h3><p>약가·급여 기준·청구 이슈처럼 진료실 밖의 변화를 먼저 정리해 드립니다.</p></article>
    <article class="card rv" style="--d:.24s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg></span><h3>필요한 순간, 바로</h3><p>문의와 자료 요청에는 담당자가 직접 답합니다. 원장님이 필요하신 때를 놓치지 않겠습니다.</p></article>
@@ -758,11 +772,11 @@ html{scroll-padding-top:94px}
   <a class="more-link" href="/cso/">CSO 업무 자세히 보기 <span aria-hidden="true">→</span></a>
   <div class="partners rv">
    <h3>함께하는 제약사 83곳</h3>
-   <p>퍼스트유팜이 판촉 업무를 위탁받아 정보를 전하는 제약사입니다. (2026년 12월 기준)</p>
+   <p>퍼스트유팜이 판촉 업무를 위탁받아 정보를 전하는 제약사입니다. 이 가운데 8곳은 보건복지부 인증 혁신형 제약기업입니다(셀트리온·동국제약·대원제약·대화제약·보령·동구바이오제약·신풍제약·일동제약). (제약사 수 2026년 12월 기준, 혁신형 제약기업 2026년 11월 확인)</p>
    <ul class="pchips">
     <li>셀트리온</li><li>보령</li><li>일동제약</li><li>동국제약</li><li>대원제약</li><li>신풍제약</li><li>동구바이오제약</li><li>대화제약</li><li>JW중외제약</li><li>제일약품</li><li>휴온스</li><li>안국약품</li><li>한올바이오파마</li><li>유유제약</li><li>경동제약</li><li>국제약품</li><li>동성제약</li><li>삼성제약</li><li>코오롱제약</li><li>경보제약</li><li>명문제약</li><li>신일제약</li><li>HLB제약</li><li>대웅바이오</li><li class="more">외 59곳</li>
    </ul>
-   <p class="pnote">목록에 있는 제약사의 제품이라도 쓸지 말지는 각 의료기관이 검토해 정합니다.</p>
+   <p class="pnote">협력 회사: Schumitt Health Korea · IZEZE Lab. 목록에 있는 제약사의 제품이라도 쓸지 말지는 각 의료기관이 검토해 정합니다.</p>
   </div>
  </div>
 </section>
@@ -800,16 +814,55 @@ html{scroll-padding-top:94px}
   <div class="kw swipe" data-dots="d2">
    <div class="kwi rv" style="--d:0s"><strong>함께 <em>고민</em>하고</strong><p>원장님이 마주하신 제도 변화와 현장의 고민에 귀 기울입니다.</p></div>
    <div class="kwi rv" style="--d:.15s"><strong>먼저 <em>찾고</em></strong><p>약가·급여·청구처럼 바쁜 진료 중엔 놓치기 쉬운 정보를 먼저 찾습니다.</p></div>
-   <div class="kwi rv" style="--d:.3s"><strong>쉽게 <em>정리</em>합니다</strong><p>찾은 정보는 블로그 [메디컬정보]에 누구나 볼 수 있게 정리해 둡니다.</p></div>
+   <div class="kwi rv" style="--d:.3s"><strong>쉽게 <em>정리</em>합니다</strong><p>찾은 정보는 블로그 [메디컬정보]와 인스타그램 「냥원장 진료노트」에 누구나 볼 수 있게 정리해 둡니다.</p></div>
   </div>
   <div class="dots" id="d2" aria-hidden="true"><i></i><i></i><i></i></div>
-  <div class="channels rv">
-   <div><h3>퍼스트유팜 공식 채널</h3><p>메디컬정보 연재와 퍼스트유팜의 소식을 확인하세요.</p></div>
-   <div class="chbtns">
-    <a class="chbtn" href="https://blog.naver.com/firstyoupharm" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#03C75A"/><path d="M7 9.5h18a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7.2L15 24.8 13.4 21.5H7a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2z" fill="#fff"/><text x="16" y="18.7" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="7.6" fill="#03C75A">blog</text></svg>네이버 블로그 <span class="ar">↗</span></a>
-    <a class="chbtn" href="https://www.instagram.com/firstyoupharm/" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><radialGradient id="ig" cx="30%" cy="107%" r="150%"><stop offset="0" stop-color="#fdf497"/><stop offset=".05" stop-color="#fdf497"/><stop offset=".45" stop-color="#fd5949"/><stop offset=".6" stop-color="#d6249f"/><stop offset=".9" stop-color="#285AEB"/></radialGradient></defs><rect width="32" height="32" rx="8" fill="url(#ig)"/><rect x="8" y="8" width="16" height="16" rx="4.6" fill="none" stroke="#fff" stroke-width="2"/><circle cx="16" cy="16" r="3.8" fill="none" stroke="#fff" stroke-width="2"/><circle cx="20.6" cy="11.4" r="1.15" fill="#fff"/></svg>인스타그램 <span class="ar">↗</span></a>
-   </div>
+ </div>
+</section>
+
+<section class="sec beyond" id="beyond" aria-labelledby="t-beyond">
+ <div class="shell">
+  <div class="biz-intro">
+   <span class="eyebrow">06 · Clinic business support</span>
+   <h2 id="t-beyond">진료에 집중하실 수 있도록,<br>진료실 밖의 일까지 함께합니다.</h2>
+   <p class="biz-lead">의약품 CSO가 핵심 사업입니다.<br>더마 코스메틱, 병원 온라인 브랜딩, 운영·개원 지원까지 네 분야에서 일합니다.</p>
   </div>
+  <div class="biz-grid">
+   <article class="biz-card biz-core"><span class="biz-num">01 · CORE</span><h3>의약품 CSO</h3><p>허가 근거로 전하고, 공급까지 확인합니다.</p><ul><li>허가사항·공식 자료로만 제품 설명</li><li>품절·재입고를 공식 확인으로 구분</li><li>입고·변동 사항을 원장님께 다시 보고</li></ul><a class="biz-link" href="/cso/">CSO 업무 자세히 보기 <span aria-hidden="true">↗</span></a></article>
+   <article class="biz-card"><span class="biz-num">02 · DERMA</span><h3>더마 코스메틱</h3><p>피부과에서 다루는 기능성 화장품을 소개합니다.</p><ul><li>IZEZE Lab 미백·주름 개선 2중 기능성 크림 3종</li><li>2026년 9월 제휴 · 피부과 중심 안내</li><li>의약품이 아닌 화장품으로, 기능성 인정 범위 안에서만 설명</li></ul></article>
+   <article class="biz-card"><span class="biz-num">03 · DIGITAL</span><h3>병원 온라인 브랜딩</h3><p>AI가 찾는 홈페이지, 블로그와 연결된 홈페이지를 만듭니다.</p><ul><li>진료·검사·의료진 중심 공식 홈페이지</li><li>네이버 블로그 기획·원고·이미지 제작</li><li>홈페이지·블로그·플레이스 정보 일치 점검</li></ul><a class="biz-link" href="#digital">제작·관리 방식 보기 <span aria-hidden="true">↗</span></a></article>
+   <article class="biz-card"><span class="biz-num">04 · SUPPORT</span><h3>운영·개원 지원</h3><p>반복되는 원내 실무와 개원 준비를 정리합니다.</p><ul><li>환자 안내문·원내 안내물·POP</li><li>직원용 전화 응대 FAQ·변경사항 공유표</li><li>개원·이전 시 홈페이지·블로그·플레이스 정보 정비</li></ul></article>
+  </div>
+  <p class="biz-note">의료정보는 병원 검수·승인 후 공개하며, 인쇄·시설 등 외부 전문업체 업무는 별도로 협의합니다.</p>
+ </div>
+</section>
+
+<section class="sec digital" id="digital" aria-labelledby="t-digital">
+ <div class="shell">
+  <div class="biz-intro"><span class="eyebrow">Website × Blog × AI</span><h2 id="t-digital">홈페이지는 공식 정보의 원본,<br>블로그는 질문의 입구.</h2><p class="biz-lead">두 채널이 같은 정보로 서로 연결될 때 AI와 환자 모두 병원을 정확하게 찾습니다.</p></div>
+  <div class="digital-grid">
+   <article class="digital-panel"><span class="biz-num">OFFICIAL WEBSITE</span><h3>“이 병원에서 무엇을 받을 수 있나요?”</h3><p>진료 분야와 실제 시행 검사, 의료진, 진료시간, 접수·주차 안내를 정리합니다. 병원이 확인한 공식 정보의 중심을 만듭니다.</p></article>
+   <article class="digital-panel"><span class="biz-num">NAVER BLOG</span><h3>“이 증상은 어떻게 확인하나요?”</h3><p>증상과 질환, 검사 준비처럼 환자가 찾는 질문을 콘텐츠로 설명합니다. 관련 진료와 방문 안내는 홈페이지로 연결합니다.</p></article>
+  </div>
+  <ul class="rules"><li><b>정보는 한 기준으로</b><span>홈페이지를 원본으로 두고 블로그·지도를 맞춥니다.</span></li><li><b>글마다 홈페이지로</b><span>블로그 글에서 공식 정보로 자연스럽게 연결합니다.</span></li><li><b>바뀌면 함께 수정</b><span>원장님 승인 후 모든 채널을 같은 날 갱신합니다.</span></li></ul>
+  <div class="search-note"><h3>환자의 병원 찾기가 네이버 검색에서 AI로 옮겨가고 있습니다.</h3><p>키워드로 블로그 목록을 비교하던 환자가 이제 AI에게 묻고, AI가 정리한 답과 출처를 봅니다. 그래서 AI가 읽기 쉽게 정리된 공식 홈페이지와 질문에 답하는 글이 함께 있어야 합니다. 네이버 AI 브리핑, Google AI 개요, ChatGPT 검색 등 2026년 12월 검색 환경을 기준으로 정리했습니다.</p></div>
+  <h3 class="process-title">기획부터 공개 이후 관리까지</h3>
+  <ol class="biz-process"><li><b>01</b><strong>상담·범위 확인</strong><span>현재 채널과 필요한 업무 확인</span></li><li><b>02</b><strong>정보 정리·제작</strong><span>실제 진료정보를 바탕으로 구성</span></li><li><b>03</b><strong>병원 검수·공개</strong><span>내용 승인 후 모바일·링크 점검</span></li><li><b>04</b><strong>변경정보 관리</strong><span>계약 범위에 따라 수정·점검</span></li></ol>
+  <h3 class="process-title" style="margin-top:56px">병원의 온라인 자산은 병원의 것입니다</h3><p class="principles-lead">제작과 운영은 퍼스트유팜이 맡고, 소유와 최종 승인은 병원에 둡니다.</p>
+  <ul class="principles"><li><b>병원 명의</b><span>도메인·호스팅·계정은 병원 명의로 개설합니다.</span></li><li><b>원장님 승인</b><span>모든 의료정보는 병원의 검수와 승인을 거쳐 공개합니다.</span></li><li><b>의료광고 점검</b><span>공개 전 의료광고 기준과 심의 대상 여부를 확인합니다.</span></li><li><b>정보 일치</b><span>바뀐 정보는 홈페이지·블로그·플레이스를 함께 고칩니다.</span></li><li><b>환자정보 배제</b><span>환자 개인정보에 접근하지 않는 범위에서 제작합니다.</span></li><li><b>자료 인계</b><span>운영을 옮기실 때 넘길 수 있는 자료를 정리해 드립니다.</span></li></ul>
+ </div>
+</section>
+
+<section class="sec portfolio" id="portfolio" aria-labelledby="t-portfolio">
+ <div class="shell">
+  <div class="biz-intro"><span class="eyebrow">07 · Our own channels</span><h2 id="t-portfolio">필요한 결과물을,<br>우리 채널에서 먼저 보여 드립니다.</h2><p class="biz-lead">원장님께 제안하는 홈페이지·블로그 연결 방식을 퍼스트유팜 채널에 먼저 적용했습니다.<br>같은 근거를 세 채널이 역할을 나눠 전하며, 지금 보고 계신 홈페이지도 직접 기획하고 운영합니다.</p></div>
+  <div class="work-grid">
+   <article class="work-card"><span class="biz-num">HOMEPAGE</span><h3>공식 홈페이지</h3><p class="work-sub">공식 정보의 원본</p><ul><li>회사·CSO·신고·교육·연락처를 한 기준으로</li><li>질문별 FAQ, AI가 읽기 쉬운 구조</li><li>지도·블로그와 같은 운영시간·주소</li></ul><a class="biz-link" href="/faq/">자주 묻는 질문 보기 <span aria-hidden="true">→</span></a></article>
+   <article class="work-card"><span class="biz-num">NAVER BLOG</span><h3>네이버 블로그</h3><p class="work-sub">깊게 읽는 글</p><ul><li>[메디컬정보] 개원가 제도·수가·청구 변화</li><li>[병원 온라인 가이드] 검색 점검 8편 연재</li><li>[나의건강노트] 환자에게 보여 줄 쉬운 건강정보</li></ul><a class="biz-link" href="https://blog.naver.com/firstyoupharm" target="_blank" rel="noopener">blog.naver.com/firstyoupharm <span aria-hidden="true">↗</span></a></article>
+   <article class="work-card"><span class="biz-num">INSTAGRAM</span><h3>인스타그램</h3><p class="work-sub">먼저 알리는 브리핑</p><ul><li>「냥원장 진료노트」 시행 전에 정리하는 제도 변화</li><li>「건강노트」 진료실에서 보여 줄 건강 카드</li><li>카드·짧은 영상으로 매주 업데이트</li></ul><a class="biz-link" href="https://www.instagram.com/firstyoupharm/" target="_blank" rel="noopener">@firstyoupharm <span aria-hidden="true">↗</span></a></article>
+  </div>
+  <p class="flowline"><b>원소스 멀티유즈</b>공식 발표·고시 확인 → 블로그 글 → 인스타 카드·영상 → 홈페이지 공식 정보로 연결</p>
+  <h3 class="feeds-title">채널 최신 글</h3>
   <!--BLOG:START-->
   <div class="blogfeed" aria-label="블로그 최신 글"><div class="bcol"><div class="bhead"><h3>메디컬정보 <small>원장님 브리핑</small></h3><a href="https://blog.naver.com/PostList.naver?blogId=firstyoupharm&amp;categoryNo=12" target="_blank" rel="noopener">전체 보기 <span aria-hidden="true">↗</span></a></div><ul class="blist"><li><a href="https://blog.naver.com/firstyoupharm/224509982775" target="_blank" rel="noopener"><img src="images/blog/224509982775.webp" width="160" height="160" loading="lazy" decoding="async" alt=""><span class="bt">12월 의원 마감 5가지, 무엇부터 챙겨야 하나요?</span><time class="bd">2026.12.09</time></a></li><li><a href="https://blog.naver.com/firstyoupharm/224508573002" target="_blank" rel="noopener"><img src="images/blog/224508573002.webp" width="160" height="160" loading="lazy" decoding="async" alt=""><span class="bt">감기 항생제 처방률, 2027년 외래관리료를 바꾸나요?</span><time class="bd">2026.12.08</time></a></li><li><a href="https://blog.naver.com/firstyoupharm/224507307430" target="_blank" rel="noopener"><img src="images/blog/224507307430.webp" width="160" height="160" loading="lazy" decoding="async" alt=""><span class="bt">중증 2형 당뇨 인슐린펌프 지원, 우리 환자도 대상일까요?</span><time class="bd">2026.12.07</time></a></li></ul></div><div class="bcol"><div class="bhead"><h3>건강정보 <small>나의건강노트</small></h3><a href="https://blog.naver.com/PostList.naver?blogId=firstyoupharm&amp;categoryNo=6" target="_blank" rel="noopener">전체 보기 <span aria-hidden="true">↗</span></a></div><ul class="blist"><li><a href="https://blog.naver.com/firstyoupharm/224509988875" target="_blank" rel="noopener"><img src="images/blog/224509988875.webp" width="160" height="160" loading="lazy" decoding="async" alt=""><span class="bt">술 마시고 푹 자면 다음 날 아침 운전해도 될까요?</span><time class="bd">2026.12.09</time></a></li><li><a href="https://blog.naver.com/firstyoupharm/224508573554" target="_blank" rel="noopener"><img src="images/blog/224508573554.webp" width="160" height="160" loading="lazy" decoding="async" alt=""><span class="bt">텐트 안 난로, 문만 조금 열어 두면 괜찮을까요?</span><time class="bd">2026.12.08</time></a></li><li><a href="https://blog.naver.com/firstyoupharm/224507316869" target="_blank" rel="noopener"><img src="images/blog/224507316869.webp" width="160" height="160" loading="lazy" decoding="async" alt=""><span class="bt">빙판길에서 넘어졌을 때, 바로 일어나도 될까요?</span><time class="bd">2026.12.07</time></a></li></ul></div></div>
   <!--BLOG:END-->
@@ -819,46 +872,6 @@ html{scroll-padding-top:94px}
    <ul class="iggrid"><li><a href="https://www.instagram.com/reel/Dgt9Eo3h0lb/" target="_blank" rel="noopener"><img src="images/ig/18085267130373344.webp" width="480" height="600" loading="lazy" decoding="async" alt="푹 자도 술은 남아요, 간은 1시간에 소주 1잔뿐"><span class="igtype">릴스</span></a></li><li><a href="https://www.instagram.com/reel/DgrkdguM4yI/" target="_blank" rel="noopener"><img src="images/ig/18104892587403348.webp" width="480" height="600" loading="lazy" decoding="async" alt="겨울 피부건조, 씻고 3분 안에 바르세요"><span class="igtype">릴스</span></a></li><li><a href="https://www.instagram.com/reel/DgrMB5bMnzF/" target="_blank" rel="noopener"><img src="images/ig/18119184659044941.webp" width="480" height="600" loading="lazy" decoding="async" alt="12월 원장님 달력, 마감 5개 순서대로 정리했어요"><span class="igtype">릴스</span></a></li><li><a href="https://www.instagram.com/reel/DgrCfJUs3va/" target="_blank" rel="noopener"><img src="images/ig/18084603047740826.webp" width="480" height="600" loading="lazy" decoding="async" alt="텐트 안 숯불, 45초면 일산화탄소가 위험 수치까지"><span class="igtype">릴스</span></a></li><li><a href="https://www.instagram.com/reel/Dgo0TNHuHjs/" target="_blank" rel="noopener"><img src="images/ig/18123477833101251.webp" width="480" height="600" loading="lazy" decoding="async" alt="원장님, 내년엔 감기 항생제 처방률이 외래관리료를 바꿉니다"><span class="igtype">릴스</span></a></li><li><a href="https://www.instagram.com/reel/DghMCReM0mv/" target="_blank" rel="noopener"><img src="images/ig/18401274922164596.webp" width="480" height="600" loading="lazy" decoding="async" alt="뜨겁지 않은데 화상? 전기장판 저온화상 주의"><span class="igtype">릴스</span></a></li></ul>
   </div>
   <!--IG:END-->
- </div>
-</section>
-
-<section class="sec beyond" id="beyond" aria-labelledby="t-beyond">
- <div class="shell">
-  <div class="biz-intro">
-   <span class="eyebrow">06 · Clinic business support</span>
-   <h2 id="t-beyond">의료 현장에서 쌓은 신뢰,<br>병원을 위한 실무로 이어갑니다.</h2>
-   <p class="biz-lead">CSO는 퍼스트유팜의 주력 사업입니다.<br>원장님께 필요한 온라인 브랜딩과 병원 운영 지원은 독립 서비스로 제공합니다.</p>
-  </div>
-  <div class="biz-grid">
-   <article class="biz-card biz-core"><span class="biz-num">01 · CORE BUSINESS</span><h3>의약품 CSO</h3><p>정확한 제품정보와 공급 현황을 전하고, 문의 이후의 확인까지 이어갑니다.</p><ul><li>허가사항·공식 자료 기반 제품 설명</li><li>품절·공급 이슈 확인과 정보 전달</li><li>제약사 문의 및 자료 소통</li></ul><a class="biz-link" href="/cso/">CSO 업무 자세히 보기 <span aria-hidden="true">↗</span></a></article>
-   <article class="biz-card"><span class="biz-num">02 · DIGITAL BRANDING</span><h3>온라인 브랜딩</h3><p>병원의 공식 정보를 정리하고, 환자가 궁금해하는 질문에 답하는 채널을 만듭니다.</p><ul><li>진료·검사·의료진 중심 공식 홈페이지</li><li>네이버 블로그 기획·원고·이미지 제작</li><li>플레이스·검색정보 일치 여부 점검</li></ul><a class="biz-link" href="#digital">제작·관리 범위 보기 <span aria-hidden="true">↗</span></a></article>
-   <article class="biz-card"><span class="biz-num">03 · OPERATIONS SUPPORT</span><h3>병원 운영 지원</h3><p>반복되는 안내 업무를 줄일 수 있도록 병원에서 바로 쓰는 자료를 제작합니다.</p><ul><li>검사 준비·진료시간·주차 안내문</li><li>휴진 공지와 원내 게시물</li><li>직원용 전화 응대 FAQ·공유자료</li></ul></article>
-   <article class="biz-card"><span class="biz-num">04 · ONLINE OPENING</span><h3>온라인 개원 지원</h3><p>개원과 이전 시, 환자가 처음 찾는 정보를 일관된 병원 브랜드로 준비합니다.</p><ul><li>홈페이지·블로그 초기 구성</li><li>플레이스·길찾기 정보 점검</li><li>주소·전화·진료시간 변경 반영</li></ul></article>
-  </div>
-  <p class="biz-note">의료정보는 병원 검수·승인 후 공개하며, 인쇄·시설 등 외부 전문업체 업무는 별도로 협의합니다.</p>
- </div>
-</section>
-
-<section class="sec digital" id="digital" aria-labelledby="t-digital">
- <div class="shell">
-  <div class="biz-intro"><span class="eyebrow">Website × Blog</span><h2 id="t-digital">홈페이지는 신뢰의 기준,<br>블로그는 발견의 시작.</h2><p class="biz-lead">같은 병원정보를 바탕으로, 서로 다른 환자의 질문에 답합니다.</p></div>
-  <div class="digital-grid">
-   <article class="digital-panel"><span class="biz-num">OFFICIAL WEBSITE</span><h3>“이 병원에서 무엇을 받을 수 있나요?”</h3><p>진료 분야와 실제 시행 검사, 의료진, 진료시간, 접수·주차 안내를 정리합니다. 병원이 확인한 공식 정보의 중심을 만듭니다.</p></article>
-   <article class="digital-panel"><span class="biz-num">NAVER BLOG</span><h3>“이 증상은 어떻게 확인하나요?”</h3><p>증상과 질환, 검사 준비처럼 환자가 찾는 질문을 콘텐츠로 설명합니다. 관련 진료와 방문 안내는 홈페이지로 연결합니다.</p></article>
-  </div>
-  <div class="search-note"><h3>AI 검색 대응도, 정확한 병원정보에서 시작합니다.</h3><p>공식 페이지의 검색 접근성과 정보 구조를 점검하고, 홈페이지·블로그·플레이스의 정보가 일치하도록 관리합니다.</p></div>
-  <h3 class="process-title">기획부터 공개 이후 관리까지</h3>
-  <ol class="biz-process"><li><b>01</b><strong>상담·범위 확인</strong><span>현재 채널과 필요한 업무 확인</span></li><li><b>02</b><strong>정보 정리·제작</strong><span>실제 진료정보를 바탕으로 구성</span></li><li><b>03</b><strong>병원 검수·공개</strong><span>내용 승인 후 모바일·링크 점검</span></li><li><b>04</b><strong>변경정보 관리</strong><span>계약 범위에 따라 수정·점검</span></li></ol>
- </div>
-</section>
-
-<section class="sec portfolio" id="portfolio" aria-labelledby="t-portfolio">
- <div class="shell">
-  <div class="biz-intro"><span class="eyebrow">07 · Our approach</span><h2 id="t-portfolio">필요한 결과물을,<br>분명한 범위로 안내합니다.</h2><p class="biz-lead">퍼스트유팜은 병원 홈페이지·블로그 제작 사업을 하고 있습니다.<br>지금 보고 계신 공식 홈페이지도 직접 기획하고 운영합니다.</p></div>
-  <div class="work-grid">
-   <article class="work-card"><span class="biz-num">CORPORATE WEBSITE</span><h3>퍼스트유팜</h3><p class="work-sub">CSO 전문성과 신뢰를 전하는 기업 홈페이지</p><ul><li>대표의 현장 이력과 회사 연혁 구분</li><li>신고·교육·신뢰 원칙 안내</li><li>공식 채널과 연락처 동선 구성</li></ul><a class="biz-link" href="#top">지금 보고 계신 홈페이지 <span aria-hidden="true">↑</span></a></article>
-   <article class="work-card"><span class="biz-num">SERVICE SCOPE</span><h3>목적에 맞춘 제작 범위</h3><p class="work-sub">병원이 확인한 진료정보를 바탕으로 구성합니다.</p><ul><li>공식 홈페이지의 진료·방문 안내 구성</li><li>블로그 기획·원고·이미지 제작</li><li>환자 안내문·원내 공지물 구성</li></ul></article>
-  </div>
  </div>
 </section>
 
