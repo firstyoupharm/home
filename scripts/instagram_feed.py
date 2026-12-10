@@ -28,6 +28,7 @@ START, END = '<!--IG:START-->', '<!--IG:END-->'
 PROFILE = 'https://www.instagram.com/firstyoupharm/'
 API_IG = 'https://graph.instagram.com'
 API_FB = 'https://graph.facebook.com'
+IG_SVG = ('<svg class="chico" viewBox="0 0 32 32" aria-hidden="true" width="26" height="26"><defs><radialGradient id="igfeedgrad" cx="30%" cy="107%" r="150%"><stop offset="0" stop-color="#fdf497"/><stop offset=".05" stop-color="#fdf497"/><stop offset=".45" stop-color="#fd5949"/><stop offset=".6" stop-color="#d6249f"/><stop offset=".9" stop-color="#285AEB"/></radialGradient></defs><rect width="32" height="32" rx="8" fill="url(#igfeedgrad)"/><rect x="8" y="8" width="16" height="16" rx="4.6" fill="none" stroke="#fff" stroke-width="2"/><circle cx="16" cy="16" r="3.8" fill="none" stroke="#fff" stroke-width="2"/><circle cx="20.6" cy="11.4" r="1.15" fill="#fff"/></svg>')
 TYPE_LABEL = {'VIDEO': '릴스', 'CAROUSEL_ALBUM': '카드뉴스', 'IMAGE': '이미지'}
 
 
@@ -84,7 +85,7 @@ def render(items):
             f'<img src="images/ig/{it["id"]}.webp" width="{WIDTH}" height="{HEIGHT}" loading="lazy" decoding="async" alt="{html.escape(it["alt"])}">'
             f'<span class="igtype">{label}</span></a></li>')
     return (f'{START}\n  <div class="igfeed" aria-labelledby="t-ig">\n'
-            f'   <div class="ighead"><h3 id="t-ig">인스타그램 최신 게시물</h3>'
+            f'   <div class="ighead"><h3 id="t-ig">{IG_SVG}인스타그램 최신 게시물</h3>'
             f'<a href="{PROFILE}" target="_blank" rel="noopener">@firstyoupharm <span aria-hidden="true">↗</span></a></div>\n'
             f'   <ul class="iggrid">{"".join(lis)}</ul>\n  </div>\n  {END}')
 
