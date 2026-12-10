@@ -362,7 +362,7 @@ a.copy,a.copy:visited,a.copy:hover,a.copy:active{color:inherit;text-decoration:n
 .mapbtn:hover{transform:translateY(-2px);box-shadow:0 10px 20px -12px rgba(14,34,56,.4)}
 .mapbtn i{font-style:normal;width:22px;height:22px;border-radius:6px;display:grid;place-items:center;font-size:.75rem;font-weight:900;color:#fff}
 .mapbtn.nv i{background:#03C75A}.mapbtn.kk i{background:#FEE500;color:#191919}.mapbtn.gg i{background:#4285F4}
-.gmap{margin:36px auto 0}.gmap iframe{display:block;width:100%;height:clamp(260px,36vw,380px);border:0;border-radius:12px;background:#e9eef3}.gmap figcaption{margin-top:10px;font-size:.86rem;color:var(--muted)}
+.gmap{margin:36px auto 0}.gmap iframe{display:block;width:100%;height:clamp(260px,36vw,380px);border:0;border-radius:12px;background:#e9eef3}.gmap-wrap{position:relative}.gmap-card{position:absolute;left:12px;top:12px;max-width:min(330px,calc(100% - 24px));background:#fff;border-radius:8px;box-shadow:0 1px 4px rgba(0,0,0,.28);padding:11px 14px;font-size:.86rem;line-height:1.5;color:var(--ink)}.gmap-card b{display:block;font-size:1rem;color:var(--navy)}.gmap-card span{display:block;color:var(--muted)}.gmap-card a{display:inline-block;margin-top:6px;font-weight:700;color:#1a73e8}.gmap figcaption{margin-top:10px;font-size:.86rem;color:var(--muted)}
 .quick{display:none}
 .dots{display:none}
 /* ===== v6: 1080px 이하 정렬 리듬 (가운데 → 왼쪽 → 오른쪽 → 가운데 → 지그재그 → 오른쪽 → 가운데 → 왼쪽) ===== */
@@ -885,10 +885,10 @@ html{scroll-padding-top:94px}
    <div class="crow"><dt>운영시간</dt><dd>평일 09:00 ~ 19:00</dd></div>
    <div class="crow"><dt>주소</dt><dd>대구광역시 동구 동부로30길 102-3, 1311호<br><span class="sub">(신천동, 올인워크)</span></dd></div>
    <div class="crow way"><dt>오시는 길</dt><dd><p class="hint">벤처밸리네거리(구 MBC네거리) 인근 · 동대구세무서가 있는 올인워크 건물</p>
-    <div class="maps"><a class="mapbtn nv" href="https://map.naver.com/p/search/%EB%8C%80%EA%B5%AC%20%EB%8F%99%EA%B5%AC%20%EB%8F%99%EB%B6%80%EB%A1%9C30%EA%B8%B8%20102-3" target="_blank" rel="noopener"><i>N</i>네이버 지도</a><a class="mapbtn kk" href="https://map.kakao.com/link/search/%EB%8C%80%EA%B5%AC%20%EB%8F%99%EA%B5%AC%20%EB%8F%99%EB%B6%80%EB%A1%9C30%EA%B8%B8%20102-3" target="_blank" rel="noopener"><i>K</i>카카오맵</a><a class="mapbtn gg" href="https://www.google.com/maps/search/?api=1&amp;query=VJ9H%2B3P%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC" target="_blank" rel="noopener"><i>G</i>구글 지도</a></div></dd></div>
+    <div class="maps"><a class="mapbtn nv" href="https://map.naver.com/p/search/%EB%8C%80%EA%B5%AC%20%EB%8F%99%EA%B5%AC%20%EB%8F%99%EB%B6%80%EB%A1%9C30%EA%B8%B8%20102-3" target="_blank" rel="noopener"><i>N</i>네이버 지도</a><a class="mapbtn kk" href="https://map.kakao.com/link/search/%EB%8C%80%EA%B5%AC%20%EB%8F%99%EA%B5%AC%20%EB%8F%99%EB%B6%80%EB%A1%9C30%EA%B8%B8%20102-3" target="_blank" rel="noopener"><i>K</i>카카오맵</a><a class="mapbtn gg" href="https://www.google.com/maps/search/?api=1&amp;query=35.86769%2C128.62931" target="_blank" rel="noopener"><i>G</i>구글 지도</a></div></dd></div>
   </dl>
  </div>
- <figure class="shell gmap"><iframe src="https://maps.google.com/maps?q=VJ9H%2B3P%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC&amp;hl=ko&amp;z=17&amp;output=embed" title="퍼스트유팜 위치 (구글 지도)" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe><figcaption>빨간 핀이 올인워크 건물(동대구세무서와 같은 건물)입니다. 13층 1311호로 오시면 됩니다.</figcaption></figure>
+ <figure class="shell gmap"><div class="gmap-wrap"><iframe src="https://maps.google.com/maps?q=35.86769%2C128.62931&amp;hl=ko&amp;z=17&amp;output=embed" title="퍼스트유팜 위치 (구글 지도)" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe><div class="gmap-card"><b>퍼스트유팜</b><span>대구광역시 동구 동부로30길 102-3, 1311호 (신천동, 올인워크)</span><a href="https://www.google.com/maps/search/?api=1&amp;query=35.86769%2C128.62931" target="_blank" rel="noopener">구글 지도에서 열기 <span aria-hidden="true">↗</span></a></div></div><figcaption>빨간 핀이 올인워크 건물(동대구세무서와 같은 건물)입니다. 13층 1311호로 오시면 됩니다.</figcaption></figure>
 </section>
 </main>
 
