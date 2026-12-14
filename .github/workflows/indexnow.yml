@@ -11,9 +11,7 @@ on:
 permissions:
   contents: read
 
-concurrency:
-  group: indexnow
-  cancel-in-progress: false
+# 대기열(concurrency)을 두지 않는다: 연속 커밋 때 대기 중인 실행이 취소되어 주소가 빠지는 것을 막는다
 
 jobs:
   ping:
