@@ -1,0 +1,37 @@
+name: IndexNow
+# 홈페이지 HTML이 바뀌면 빙·네이버 등 IndexNow 참여 검색엔진에 바뀐 주소를 알린다 (구글은 서치 콘솔에서 따로)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**.html'
+  workflow_dispatch:   # 수동 실행 = sitemap.xml 전체 주소를 보냄
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Send changed URLs
+        if: github.event_name == 'push'
+        run: python scripts/indexnow.py changed "${{ github.event.before }}" "${{ github.sha }}"
+
+      - name: Send all sitemap URLs
+        if: github.event_name == 'workflow_dispatch'
+        run: python scripts/indexnow.py all
